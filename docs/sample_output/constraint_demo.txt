@@ -1,0 +1,16 @@
+$ python run_queries.py --constraint-demo
+
+
+[stderr]
+Traceback (most recent call last):
+  File "C:\PlayArena\question2\run_queries.py", line 111, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\PlayArena\question2\run_queries.py", line 94, in main
+    return constraint_demo()
+  File "C:\PlayArena\question2\run_queries.py", line 69, in constraint_demo
+    with open(db.SCHEMA_PATH, encoding="utf-8") as fh:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\PlayArena\\question2\\schema.sql'
+
+[exit code 1]

@@ -1,0 +1,5 @@
+$ python main.py --reset   (stdin: ['1', 'Ravi Shankar', 'ravi.s@example.com', '9876500099', '1999-05-20', 'Chennai', '1', 'Bad Phone', 'bad.phone@example.com', '98765', '1', 'Tiny Tot', 'tiny@example.com', '9876500100', '2023-03-01', '1', 'Young Kid', 'young@example.com', '9876500101', '2015-06-10', 'Madurai', '', '', '1', 'Young Kid', 'young@example.com', '9876500101', '2015-06-10', 'Madurai', 'K. Parent', '9876500102', '1', 'Copy Cat', 'arjun.k@example.com', '9876500103', '2000-01-01', 'Trichy', '1', 'Bad Date', 'bad.date@example.com', '9876500104', '2010-02-30', 'abc', '0'])
+
+[Fatal] Could not prepare the database: [Errno 13] Permission denied: 'C:\\PlayArena\\question2\\schema.sql'
+
+[exit code 1]

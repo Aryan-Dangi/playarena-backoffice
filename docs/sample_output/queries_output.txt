@@ -1,0 +1,20 @@
+$ python run_queries.py
+
+
+[stderr]
+Traceback (most recent call last):
+  File "C:\PlayArena\question2\run_queries.py", line 111, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\PlayArena\question2\run_queries.py", line 101, in main
+    db.build_database(conn)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\PlayArena\question2\app\db.py", line 47, in build_database
+    conn.executescript(_read_sql(SCHEMA_PATH))
+                       ~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\PlayArena\question2\app\db.py", line 41, in _read_sql
+    with open(path, encoding="utf-8") as fh:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\PlayArena\\question2\\schema.sql'
+
+[exit code 1]

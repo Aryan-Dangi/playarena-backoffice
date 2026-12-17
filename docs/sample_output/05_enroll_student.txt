@@ -1,0 +1,5 @@
+$ python main.py --reset   (stdin: ['5', '5', '3', '2000', '2', '5', '2', '3', '1000', '1', '5', '11', '6', '6500', '1', '5', '11', '4', '7000', '1', '5', '5', '2', '5000', '1', '5', '6', '1', 'lots', '5', '6', '1', '0', '1', '5', '6', '1', '3000', 'Cheque', '5', '6', '1', '9000', '1', '5', '6', '1', '3000', '3', '0'])
+
+[Fatal] Could not prepare the database: [Errno 13] Permission denied: 'C:\\PlayArena\\question2\\schema.sql'
+
+[exit code 1]
