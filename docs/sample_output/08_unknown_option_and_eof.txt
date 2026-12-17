@@ -1,5 +1,63 @@
 $ python main.py --reset   (stdin: ['9', '', 'hello', '1', 'Half Way', 'half@example.com'])
 
-[Fatal] Could not prepare the database: [Errno 13] Permission denied: 'C:\\PlayArena\\question2\\schema.sql'
+Database created from schema.sql + seed.sql.
 
-[exit code 1]
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 9
+[Input error] '9' is not a valid option. Enter 0-7.
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 
+[Input error] '' is not a valid option. Enter 0-7.
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: hello
+[Input error] 'hello' is not a valid option. Enter 0-7.
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 1
+
+-- Add Student --
+Name: Half Way
+Email: half@example.com
+Phone (10 digits): -- end Add Student --
+
+End of input. Goodbye!
+
+[exit code 0]

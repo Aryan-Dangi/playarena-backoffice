@@ -1,5 +1,90 @@
 $ python main.py --reset   (stdin: ['3', '1', '9123456780', '3', '1', '91234-5678', '3', 'one', '3', '999', '0'])
 
-[Fatal] Could not prepare the database: [Errno 13] Permission denied: 'C:\\PlayArena\\question2\\schema.sql'
+Database created from schema.sql + seed.sql.
 
-[exit code 1]
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 3
+
+-- Update Student Phone --
+Student id: 1
+Current phone for Arjun K: 9876500001
+New phone (10 digits): 9123456780
+Phone updated: Arjun K -> 9123456780
+-- end Update Student Phone --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 3
+
+-- Update Student Phone --
+Student id: 1
+Current phone for Arjun K: 9123456780
+New phone (10 digits): 91234-5678
+[Input error] Phone must be exactly 10 digits (got '91234-5678').
+-- end Update Student Phone --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 3
+
+-- Update Student Phone --
+Student id: one
+[Input error] Student id must be a whole number (got 'one').
+-- end Update Student Phone --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 3
+
+-- Update Student Phone --
+Student id: 999
+[Input error] No student with id 999.
+-- end Update Student Phone --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 0
+Goodbye!
+
+[exit code 0]

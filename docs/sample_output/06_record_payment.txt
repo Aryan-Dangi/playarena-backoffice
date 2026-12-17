@@ -1,5 +1,193 @@
 $ python main.py --reset   (stdin: ['6', '3', '1000', '1', '6', '3', '5000', '2', '6', '2', '100', '2', '6', '5', '100', '1', '6', '3', 'abc', '6', '3', '-50', '6', '3', '500', 'Cheque', '6', '3', '2000', 'Card', '6', '777', '0'])
 
-[Fatal] Could not prepare the database: [Errno 13] Permission denied: 'C:\\PlayArena\\question2\\schema.sql'
+Database created from schema.sql + seed.sql.
 
-[exit code 1]
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 6
+
+-- Record Payment --
+Enrollment id: 3
+Kavin R / Cricket Morning: fee Rs.6,000.00, paid Rs.3,000.00, balance Rs.3,000.00
+Amount: 1000
+Mode (1=Cash 2=UPI 3=Card): 1
+Payment 21 recorded. Remaining balance: Rs.2,000.00
+-- end Record Payment --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 6
+
+-- Record Payment --
+Enrollment id: 3
+Kavin R / Cricket Morning: fee Rs.6,000.00, paid Rs.4,000.00, balance Rs.2,000.00
+Amount: 5000
+Mode (1=Cash 2=UPI 3=Card): 2
+[Input error] Amount Rs.5,000.00 is more than the balance due Rs.2,000.00.
+-- end Record Payment --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 6
+
+-- Record Payment --
+Enrollment id: 2
+Meera S / Cricket Morning: fee Rs.6,000.00, paid Rs.6,000.00, balance Rs.0.00
+Amount: 100
+Mode (1=Cash 2=UPI 3=Card): 2
+[Input error] Enrollment 2 is already fully paid.
+-- end Record Payment --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 6
+
+-- Record Payment --
+Enrollment id: 5
+Rahul V / Cricket Morning: fee Rs.6,000.00, paid Rs.0.00, balance Rs.6,000.00
+Amount: 100
+Mode (1=Cash 2=UPI 3=Card): 1
+[Input error] Enrollment 5 is cancelled; payments not accepted.
+-- end Record Payment --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 6
+
+-- Record Payment --
+Enrollment id: 3
+Kavin R / Cricket Morning: fee Rs.6,000.00, paid Rs.4,000.00, balance Rs.2,000.00
+Amount: abc
+[Input error] Amount must be a number (got 'abc').
+-- end Record Payment --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 6
+
+-- Record Payment --
+Enrollment id: 3
+Kavin R / Cricket Morning: fee Rs.6,000.00, paid Rs.4,000.00, balance Rs.2,000.00
+Amount: -50
+[Input error] Amount must be at least 0.01.
+-- end Record Payment --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 6
+
+-- Record Payment --
+Enrollment id: 3
+Kavin R / Cricket Morning: fee Rs.6,000.00, paid Rs.4,000.00, balance Rs.2,000.00
+Amount: 500
+Mode (1=Cash 2=UPI 3=Card): Cheque
+[Input error] Mode must be one of Cash, UPI, Card (got 'Cheque').
+-- end Record Payment --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 6
+
+-- Record Payment --
+Enrollment id: 3
+Kavin R / Cricket Morning: fee Rs.6,000.00, paid Rs.4,000.00, balance Rs.2,000.00
+Amount: 2000
+Mode (1=Cash 2=UPI 3=Card): Card
+Payment 22 recorded. Remaining balance: Rs.0.00
+-- end Record Payment --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 6
+
+-- Record Payment --
+Enrollment id: 777
+[Input error] No enrollment with id 777.
+-- end Record Payment --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 0
+Goodbye!
+
+[exit code 0]

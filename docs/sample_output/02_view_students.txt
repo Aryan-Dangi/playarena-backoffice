@@ -1,5 +1,49 @@
 $ python main.py --reset   (stdin: ['2', '0'])
 
-[Fatal] Could not prepare the database: [Errno 13] Permission denied: 'C:\\PlayArena\\question2\\schema.sql'
+Database created from schema.sql + seed.sql.
 
-[exit code 1]
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 2
+
+-- Students --
+  [S1] Arjun K, 18y, Chennai, ph 9876500001, arjun.k@example.com  | enrollments: 2
+  [S2] Meera S, 14y minor, Coimbatore, ph 9876500002, meera.s@example.com  | enrollments: 2
+  [S3] Kavin R, 12y minor, Chennai, ph 9876500003, kavin.r@example.com  | enrollments: 2
+  [S4] Divya N, 25y, Madurai, ph 9876500004, divya.n@example.com  | enrollments: 2
+  [S5] Rahul V, 28y, Bengaluru, ph 9876500005, rahul.v@example.com  | enrollments: 1
+  [S6] Sneha P, 16y minor, Chennai, ph 9876500006, sneha.p@example.com  | enrollments: 1
+  [S7] Karthik M, 21y, Trichy, ph 9876500007, karthik.m@example.com  | enrollments: 1
+  [S8] Priya D, 10y minor, Coimbatore, ph 9876500008, priya.d@example.com  | enrollments: 1
+  [S9] Vignesh T, 31y, Chennai, ph 9876500009, vignesh.t@example.com  | enrollments: 1
+  [S10] Ananya R, 8y minor, Madurai, ph 9876500010, ananya.r@example.com  | enrollments: 1
+  [S11] Harish B, 23y, Bengaluru, ph 9876500011, harish.b@example.com  | enrollments: 2
+  [S12] Lakshmi G, 17y minor, Chennai, ph 9876500012, lakshmi.g@example.com  | enrollments: 1
+  [S13] Rohan J, 25y, Coimbatore, ph 9876500013, rohan.j@example.com  | enrollments: 1
+  [S14] Nithya K, 15y minor, Trichy, ph 9876500014, nithya.k@example.com  | enrollments: 1
+  [S15] Aditya S, 36y, Bengaluru, ph 9876500015, aditya.s@example.com  | enrollments: 1
+Total: 15 student(s)
+-- end View Students --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 0
+Goodbye!
+
+[exit code 0]

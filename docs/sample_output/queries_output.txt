@@ -1,20 +1,146 @@
 $ python run_queries.py
 
+Running queries.sql against a fresh in-memory database (schema.sql + seed.sql)
 
-[stderr]
-Traceback (most recent call last):
-  File "C:\PlayArena\question2\run_queries.py", line 111, in <module>
-    sys.exit(main())
-             ~~~~^^
-  File "C:\PlayArena\question2\run_queries.py", line 101, in main
-    db.build_database(conn)
-    ~~~~~~~~~~~~~~~~~^^^^^^
-  File "C:\PlayArena\question2\app\db.py", line 47, in build_database
-    conn.executescript(_read_sql(SCHEMA_PATH))
-                       ~~~~~~~~~^^^^^^^^^^^^^
-  File "C:\PlayArena\question2\app\db.py", line 41, in _read_sql
-    with open(path, encoding="utf-8") as fh:
-         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
-PermissionError: [Errno 13] Permission denied: 'C:\\PlayArena\\question2\\schema.sql'
+======================================================================
+Query 1: Students enrolled in Cricket, ordered by name
+======================================================================
+student_id  name       batch_name       status
+----------  ---------  ---------------  ------
+10          Ananya R   Cricket Evening  Active
+1           Arjun K    Cricket Morning  Active
+4           Divya N    Cricket Morning  Active
+7           Karthik M  Cricket Evening  Active
+3           Kavin R    Cricket Morning  Active
+2           Meera S    Cricket Morning  Active
+8           Priya D    Cricket Evening  Active
+6           Sneha P    Cricket Evening  Active
+9           Vignesh T  Cricket Evening  Active
+(9 row(s))
 
-[exit code 1]
+======================================================================
+Query 2: Distinct cities our students come from
+======================================================================
+city      
+----------
+Bengaluru 
+Chennai   
+Coimbatore
+Madurai   
+Trichy    
+(5 row(s))
+
+======================================================================
+Query 3: Close every batch whose end date has passed
+======================================================================
+1 row(s) affected
+
+======================================================================
+Query 4: Delete cancelled enrollments that never received a payment
+======================================================================
+2 row(s) affected
+
+======================================================================
+Query 5: Number of active students per sport (COUNT + GROUP BY)
+======================================================================
+sport      active_students
+---------  ---------------
+Cricket    9              
+Badminton  3              
+Football   3              
+Swimming   0              
+Tennis     0              
+(5 row(s))
+
+======================================================================
+Query 6: Revenue collected per coach, only coaches above 10,000 (HAVING)
+======================================================================
+coach       revenue
+----------  -------
+R. Mohan    49000.0
+K. Lakshmi  17500.0
+A. Joseph   12500.0
+(3 row(s))
+
+======================================================================
+Query 7: Average, minimum and maximum batch fee per sport
+======================================================================
+sport      avg_fee  min_fee  max_fee
+---------  -------  -------  -------
+Badminton  4500.0   4500.0   4500.0 
+Cricket    6250.0   6000.0   6500.0 
+Football   5000.0   5000.0   5000.0 
+Swimming   7000.0   7000.0   7000.0 
+Tennis     8000.0   8000.0   8000.0 
+(5 row(s))
+
+======================================================================
+Query 8: INNER JOIN - student, sport, coach and timing for active enrollments
+======================================================================
+student    sport      coach      batch_name         timing             
+---------  ---------  ---------  -----------------  -------------------
+Aditya S   Badminton  S. Priya   Badminton Weekend  Sat-Sun 07:00-09:00
+Meera S    Badminton  S. Priya   Badminton Weekend  Sat-Sun 07:00-09:00
+Nithya K   Badminton  S. Priya   Badminton Weekend  Sat-Sun 07:00-09:00
+Ananya R   Cricket    R. Mohan   Cricket Evening    Mon-Fri 17:30-19:00
+Arjun K    Cricket    R. Mohan   Cricket Morning    Mon-Fri 06:00-07:30
+Divya N    Cricket    R. Mohan   Cricket Morning    Mon-Fri 06:00-07:30
+Karthik M  Cricket    R. Mohan   Cricket Evening    Mon-Fri 17:30-19:00
+Kavin R    Cricket    R. Mohan   Cricket Morning    Mon-Fri 06:00-07:30
+Meera S    Cricket    R. Mohan   Cricket Morning    Mon-Fri 06:00-07:30
+Priya D    Cricket    R. Mohan   Cricket Evening    Mon-Fri 17:30-19:00
+Sneha P    Cricket    R. Mohan   Cricket Evening    Mon-Fri 17:30-19:00
+Vignesh T  Cricket    R. Mohan   Cricket Evening    Mon-Fri 17:30-19:00
+Arjun K    Football   A. Joseph  Football Evening   Mon-Fri 17:00-18:30
+Harish B   Football   A. Joseph  Football Evening   Mon-Fri 17:00-18:30
+Lakshmi G  Football   A. Joseph  Football Evening   Mon-Fri 17:00-18:30
+(15 row(s))
+
+======================================================================
+Query 9: LEFT JOIN - batches with no enrollments at all
+======================================================================
+batch_id  batch_name      timing               status
+--------  --------------  -------------------  ------
+5         Tennis Evening  Tue-Thu 18:00-19:30  Open  
+(1 row(s))
+
+======================================================================
+Query 10: Students with balance due > 0 (fee, total paid, balance)
+======================================================================
+student_id  student    batch_name         fee     total_paid  balance_due
+----------  ---------  -----------------  ------  ----------  -----------
+9           Vignesh T  Cricket Evening    6500.0  2000.0      4500.0     
+15          Aditya S   Badminton Weekend  4500.0  1000.0      3500.0     
+11          Harish B   Swimming Kids      7000.0  3500.0      3500.0     
+3           Kavin R    Cricket Morning    6000.0  3000.0      3000.0     
+11          Harish B   Football Evening   5000.0  2500.0      2500.0     
+14          Nithya K   Badminton Weekend  4500.0  2000.0      2500.0     
+(6 row(s))
+
+======================================================================
+Report A: Revenue collected per sport
+======================================================================
+sport      revenue
+---------  -------
+Cricket    49000.0
+Swimming   17500.0
+Football   12500.0
+Badminton  7500.0 
+Tennis     0      
+(5 row(s))
+
+======================================================================
+Report B: Batch occupancy (non-cancelled enrollments vs capacity)
+======================================================================
+batch_id  batch_name         sport      coach       capacity  status  enrolled  occupancy_pct
+--------  -----------------  ---------  ----------  --------  ------  --------  -------------
+6         Cricket Evening    Cricket    R. Mohan    5         Full    5         100.0        
+4         Swimming Kids      Swimming   K. Lakshmi  8         Closed  3         37.5         
+3         Badminton Weekend  Badminton  S. Priya    10        Open    3         30.0         
+1         Cricket Morning    Cricket    R. Mohan    20        Open    4         20.0         
+2         Football Evening   Football   A. Joseph   25        Closed  3         12.0         
+5         Tennis Evening     Tennis     K. Lakshmi  6         Open    0         0.0          
+(6 row(s))
+
+
+[exit code 0]

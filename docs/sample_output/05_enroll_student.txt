@@ -1,5 +1,322 @@
 $ python main.py --reset   (stdin: ['5', '5', '3', '2000', '2', '5', '2', '3', '1000', '1', '5', '11', '6', '6500', '1', '5', '11', '4', '7000', '1', '5', '5', '2', '5000', '1', '5', '6', '1', 'lots', '5', '6', '1', '0', '1', '5', '6', '1', '3000', 'Cheque', '5', '6', '1', '9000', '1', '5', '6', '1', '3000', '3', '0'])
 
-[Fatal] Could not prepare the database: [Errno 13] Permission denied: 'C:\\PlayArena\\question2\\schema.sql'
+Database created from schema.sql + seed.sql.
 
-[exit code 1]
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 5
+
+-- Enroll Student in Batch --
+Batches:
+  [B1] Cricket Morning (Cricket, coach R. Mohan) Mon-Fri 06:00-07:30 fee Rs.6,000 4/20 Open
+  [B2] Football Evening (Football, coach A. Joseph) Mon-Fri 17:00-18:30 fee Rs.5,000 3/25 Open
+  [B3] Badminton Weekend (Badminton, coach S. Priya) Sat-Sun 07:00-09:00 fee Rs.4,500 3/10 Open
+  [B4] Swimming Kids (Swimming, coach K. Lakshmi) Mon-Wed 16:00-17:00 fee Rs.7,000 3/8 Closed
+  [B5] Tennis Evening (Tennis, coach K. Lakshmi) Tue-Thu 18:00-19:30 fee Rs.8,000 0/6 Open
+  [B6] Cricket Evening (Cricket, coach R. Mohan) Mon-Fri 17:30-19:00 fee Rs.6,500 5/5 Full
+Student id: 5
+Batch id: 3
+Fee for Badminton Weekend: Rs.4,500.00
+First payment amount: 2000
+Mode (1=Cash 2=UPI 3=Card or type it): 2
+BEGIN transaction
+  inserted enrollment 21
+  inserted payment 21
+COMMIT - enrollment and payment saved
+Enrolled: enrollment 21, first payment 21.
+-- end Enroll Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 5
+
+-- Enroll Student in Batch --
+Batches:
+  [B1] Cricket Morning (Cricket, coach R. Mohan) Mon-Fri 06:00-07:30 fee Rs.6,000 4/20 Open
+  [B2] Football Evening (Football, coach A. Joseph) Mon-Fri 17:00-18:30 fee Rs.5,000 3/25 Open
+  [B3] Badminton Weekend (Badminton, coach S. Priya) Sat-Sun 07:00-09:00 fee Rs.4,500 4/10 Open
+  [B4] Swimming Kids (Swimming, coach K. Lakshmi) Mon-Wed 16:00-17:00 fee Rs.7,000 3/8 Closed
+  [B5] Tennis Evening (Tennis, coach K. Lakshmi) Tue-Thu 18:00-19:30 fee Rs.8,000 0/6 Open
+  [B6] Cricket Evening (Cricket, coach R. Mohan) Mon-Fri 17:30-19:00 fee Rs.6,500 5/5 Full
+Student id: 2
+Batch id: 3
+Fee for Badminton Weekend: Rs.4,500.00
+First payment amount: 1000
+Mode (1=Cash 2=UPI 3=Card or type it): 1
+BEGIN transaction
+ROLLBACK - no changes were saved
+[Duplicate enrollment] Student 2 already has enrollment 15 (Active) in batch 3.
+-- end Enroll Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 5
+
+-- Enroll Student in Batch --
+Batches:
+  [B1] Cricket Morning (Cricket, coach R. Mohan) Mon-Fri 06:00-07:30 fee Rs.6,000 4/20 Open
+  [B2] Football Evening (Football, coach A. Joseph) Mon-Fri 17:00-18:30 fee Rs.5,000 3/25 Open
+  [B3] Badminton Weekend (Badminton, coach S. Priya) Sat-Sun 07:00-09:00 fee Rs.4,500 4/10 Open
+  [B4] Swimming Kids (Swimming, coach K. Lakshmi) Mon-Wed 16:00-17:00 fee Rs.7,000 3/8 Closed
+  [B5] Tennis Evening (Tennis, coach K. Lakshmi) Tue-Thu 18:00-19:30 fee Rs.8,000 0/6 Open
+  [B6] Cricket Evening (Cricket, coach R. Mohan) Mon-Fri 17:30-19:00 fee Rs.6,500 5/5 Full
+Student id: 11
+Batch id: 6
+Fee for Cricket Evening: Rs.6,500.00
+First payment amount: 6500
+Mode (1=Cash 2=UPI 3=Card or type it): 1
+BEGIN transaction
+ROLLBACK - no changes were saved
+[Batch unavailable] Batch 6 'Cricket Evening' is full (5/5).
+-- end Enroll Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 5
+
+-- Enroll Student in Batch --
+Batches:
+  [B1] Cricket Morning (Cricket, coach R. Mohan) Mon-Fri 06:00-07:30 fee Rs.6,000 4/20 Open
+  [B2] Football Evening (Football, coach A. Joseph) Mon-Fri 17:00-18:30 fee Rs.5,000 3/25 Open
+  [B3] Badminton Weekend (Badminton, coach S. Priya) Sat-Sun 07:00-09:00 fee Rs.4,500 4/10 Open
+  [B4] Swimming Kids (Swimming, coach K. Lakshmi) Mon-Wed 16:00-17:00 fee Rs.7,000 3/8 Closed
+  [B5] Tennis Evening (Tennis, coach K. Lakshmi) Tue-Thu 18:00-19:30 fee Rs.8,000 0/6 Open
+  [B6] Cricket Evening (Cricket, coach R. Mohan) Mon-Fri 17:30-19:00 fee Rs.6,500 5/5 Full
+Student id: 11
+Batch id: 4
+Fee for Swimming Kids: Rs.7,000.00
+First payment amount: 7000
+Mode (1=Cash 2=UPI 3=Card or type it): 1
+BEGIN transaction
+ROLLBACK - no changes were saved
+[Batch unavailable] Batch 4 'Swimming Kids' is closed for enrollment.
+-- end Enroll Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 5
+
+-- Enroll Student in Batch --
+Batches:
+  [B1] Cricket Morning (Cricket, coach R. Mohan) Mon-Fri 06:00-07:30 fee Rs.6,000 4/20 Open
+  [B2] Football Evening (Football, coach A. Joseph) Mon-Fri 17:00-18:30 fee Rs.5,000 3/25 Open
+  [B3] Badminton Weekend (Badminton, coach S. Priya) Sat-Sun 07:00-09:00 fee Rs.4,500 4/10 Open
+  [B4] Swimming Kids (Swimming, coach K. Lakshmi) Mon-Wed 16:00-17:00 fee Rs.7,000 3/8 Closed
+  [B5] Tennis Evening (Tennis, coach K. Lakshmi) Tue-Thu 18:00-19:30 fee Rs.8,000 0/6 Open
+  [B6] Cricket Evening (Cricket, coach R. Mohan) Mon-Fri 17:30-19:00 fee Rs.6,500 5/5 Full
+Student id: 5
+Batch id: 2
+Fee for Football Evening: Rs.5,000.00
+First payment amount: 5000
+Mode (1=Cash 2=UPI 3=Card or type it): 1
+BEGIN transaction
+ROLLBACK - no changes were saved
+[Batch unavailable] Batch 2 'Football Evening' is closed for enrollment.
+-- end Enroll Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 5
+
+-- Enroll Student in Batch --
+Batches:
+  [B1] Cricket Morning (Cricket, coach R. Mohan) Mon-Fri 06:00-07:30 fee Rs.6,000 4/20 Open
+  [B2] Football Evening (Football, coach A. Joseph) Mon-Fri 17:00-18:30 fee Rs.5,000 3/25 Open
+  [B3] Badminton Weekend (Badminton, coach S. Priya) Sat-Sun 07:00-09:00 fee Rs.4,500 4/10 Open
+  [B4] Swimming Kids (Swimming, coach K. Lakshmi) Mon-Wed 16:00-17:00 fee Rs.7,000 3/8 Closed
+  [B5] Tennis Evening (Tennis, coach K. Lakshmi) Tue-Thu 18:00-19:30 fee Rs.8,000 0/6 Open
+  [B6] Cricket Evening (Cricket, coach R. Mohan) Mon-Fri 17:30-19:00 fee Rs.6,500 5/5 Full
+Student id: 6
+Batch id: 1
+Fee for Cricket Morning: Rs.6,000.00
+First payment amount: lots
+[Input error] First payment amount must be a number (got 'lots').
+-- end Enroll Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 5
+
+-- Enroll Student in Batch --
+Batches:
+  [B1] Cricket Morning (Cricket, coach R. Mohan) Mon-Fri 06:00-07:30 fee Rs.6,000 4/20 Open
+  [B2] Football Evening (Football, coach A. Joseph) Mon-Fri 17:00-18:30 fee Rs.5,000 3/25 Open
+  [B3] Badminton Weekend (Badminton, coach S. Priya) Sat-Sun 07:00-09:00 fee Rs.4,500 4/10 Open
+  [B4] Swimming Kids (Swimming, coach K. Lakshmi) Mon-Wed 16:00-17:00 fee Rs.7,000 3/8 Closed
+  [B5] Tennis Evening (Tennis, coach K. Lakshmi) Tue-Thu 18:00-19:30 fee Rs.8,000 0/6 Open
+  [B6] Cricket Evening (Cricket, coach R. Mohan) Mon-Fri 17:30-19:00 fee Rs.6,500 5/5 Full
+Student id: 6
+Batch id: 1
+Fee for Cricket Morning: Rs.6,000.00
+First payment amount: 0
+Mode (1=Cash 2=UPI 3=Card or type it): 1
+BEGIN transaction
+  inserted enrollment 22
+ROLLBACK - no changes were saved
+[Database constraint] CHECK constraint failed: chk_payment_amount
+-- end Enroll Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 5
+
+-- Enroll Student in Batch --
+Batches:
+  [B1] Cricket Morning (Cricket, coach R. Mohan) Mon-Fri 06:00-07:30 fee Rs.6,000 4/20 Open
+  [B2] Football Evening (Football, coach A. Joseph) Mon-Fri 17:00-18:30 fee Rs.5,000 3/25 Open
+  [B3] Badminton Weekend (Badminton, coach S. Priya) Sat-Sun 07:00-09:00 fee Rs.4,500 4/10 Open
+  [B4] Swimming Kids (Swimming, coach K. Lakshmi) Mon-Wed 16:00-17:00 fee Rs.7,000 3/8 Closed
+  [B5] Tennis Evening (Tennis, coach K. Lakshmi) Tue-Thu 18:00-19:30 fee Rs.8,000 0/6 Open
+  [B6] Cricket Evening (Cricket, coach R. Mohan) Mon-Fri 17:30-19:00 fee Rs.6,500 5/5 Full
+Student id: 6
+Batch id: 1
+Fee for Cricket Morning: Rs.6,000.00
+First payment amount: 3000
+Mode (1=Cash 2=UPI 3=Card or type it): Cheque
+BEGIN transaction
+  inserted enrollment 22
+ROLLBACK - no changes were saved
+[Database constraint] CHECK constraint failed: chk_payment_mode
+-- end Enroll Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 5
+
+-- Enroll Student in Batch --
+Batches:
+  [B1] Cricket Morning (Cricket, coach R. Mohan) Mon-Fri 06:00-07:30 fee Rs.6,000 4/20 Open
+  [B2] Football Evening (Football, coach A. Joseph) Mon-Fri 17:00-18:30 fee Rs.5,000 3/25 Open
+  [B3] Badminton Weekend (Badminton, coach S. Priya) Sat-Sun 07:00-09:00 fee Rs.4,500 4/10 Open
+  [B4] Swimming Kids (Swimming, coach K. Lakshmi) Mon-Wed 16:00-17:00 fee Rs.7,000 3/8 Closed
+  [B5] Tennis Evening (Tennis, coach K. Lakshmi) Tue-Thu 18:00-19:30 fee Rs.8,000 0/6 Open
+  [B6] Cricket Evening (Cricket, coach R. Mohan) Mon-Fri 17:30-19:00 fee Rs.6,500 5/5 Full
+Student id: 6
+Batch id: 1
+Fee for Cricket Morning: Rs.6,000.00
+First payment amount: 9000
+Mode (1=Cash 2=UPI 3=Card or type it): 1
+BEGIN transaction
+  inserted enrollment 22
+ROLLBACK - no changes were saved
+[Input error] First payment Rs.9,000.00 exceeds the batch fee Rs.6,000.00.
+-- end Enroll Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 5
+
+-- Enroll Student in Batch --
+Batches:
+  [B1] Cricket Morning (Cricket, coach R. Mohan) Mon-Fri 06:00-07:30 fee Rs.6,000 4/20 Open
+  [B2] Football Evening (Football, coach A. Joseph) Mon-Fri 17:00-18:30 fee Rs.5,000 3/25 Open
+  [B3] Badminton Weekend (Badminton, coach S. Priya) Sat-Sun 07:00-09:00 fee Rs.4,500 4/10 Open
+  [B4] Swimming Kids (Swimming, coach K. Lakshmi) Mon-Wed 16:00-17:00 fee Rs.7,000 3/8 Closed
+  [B5] Tennis Evening (Tennis, coach K. Lakshmi) Tue-Thu 18:00-19:30 fee Rs.8,000 0/6 Open
+  [B6] Cricket Evening (Cricket, coach R. Mohan) Mon-Fri 17:30-19:00 fee Rs.6,500 5/5 Full
+Student id: 6
+Batch id: 1
+Fee for Cricket Morning: Rs.6,000.00
+First payment amount: 3000
+Mode (1=Cash 2=UPI 3=Card or type it): 3
+BEGIN transaction
+  inserted enrollment 22
+  inserted payment 22
+COMMIT - enrollment and payment saved
+Enrolled: enrollment 22, first payment 22.
+-- end Enroll Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 0
+Goodbye!
+
+[exit code 0]

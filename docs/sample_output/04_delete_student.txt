@@ -1,5 +1,90 @@
 $ python main.py --reset   (stdin: ['4', '5', 'no', '4', '5', 'YES', '4', '5', '4', '-3', '0'])
 
-[Fatal] Could not prepare the database: [Errno 13] Permission denied: 'C:\\PlayArena\\question2\\schema.sql'
+Database created from schema.sql + seed.sql.
 
-[exit code 1]
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 4
+
+-- Delete Student --
+Student id: 5
+Deleting Rahul V will also remove 1 enrollment(s) and 0 payment(s) (ON DELETE CASCADE).
+Type YES to confirm: no
+Delete cancelled.
+-- end Delete Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 4
+
+-- Delete Student --
+Student id: 5
+Deleting Rahul V will also remove 1 enrollment(s) and 0 payment(s) (ON DELETE CASCADE).
+Type YES to confirm: YES
+Student 5 deleted. Remaining enrollments for that id: 0
+-- end Delete Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 4
+
+-- Delete Student --
+Student id: 5
+[Input error] No student with id 5.
+-- end Delete Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 4
+
+-- Delete Student --
+Student id: -3
+[Input error] Student id must be at least 1.
+-- end Delete Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 0
+Goodbye!
+
+[exit code 0]

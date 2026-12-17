@@ -1,5 +1,180 @@
 $ python main.py --reset   (stdin: ['1', 'Ravi Shankar', 'ravi.s@example.com', '9876500099', '1999-05-20', 'Chennai', '1', 'Bad Phone', 'bad.phone@example.com', '98765', '1', 'Tiny Tot', 'tiny@example.com', '9876500100', '2023-03-01', '1', 'Young Kid', 'young@example.com', '9876500101', '2015-06-10', 'Madurai', '', '', '1', 'Young Kid', 'young@example.com', '9876500101', '2015-06-10', 'Madurai', 'K. Parent', '9876500102', '1', 'Copy Cat', 'arjun.k@example.com', '9876500103', '2000-01-01', 'Trichy', '1', 'Bad Date', 'bad.date@example.com', '9876500104', '2010-02-30', 'abc', '0'])
 
-[Fatal] Could not prepare the database: [Errno 13] Permission denied: 'C:\\PlayArena\\question2\\schema.sql'
+Database created from schema.sql + seed.sql.
 
-[exit code 1]
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 1
+
+-- Add Student --
+Name: Ravi Shankar
+Email: ravi.s@example.com
+Phone (10 digits): 9876500099
+Date of birth (YYYY-MM-DD): 1999-05-20
+City: Chennai
+Student added with id 16: [S16] Ravi Shankar, 27y, Chennai, ph 9876500099, ravi.s@example.com
+-- end Add Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 1
+
+-- Add Student --
+Name: Bad Phone
+Email: bad.phone@example.com
+Phone (10 digits): 98765
+[Input error] Phone must be exactly 10 digits (got '98765').
+-- end Add Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 1
+
+-- Add Student --
+Name: Tiny Tot
+Email: tiny@example.com
+Phone (10 digits): 9876500100
+Date of birth (YYYY-MM-DD): 2023-03-01
+[Invalid age] Student is 3 years old; minimum age is 5.
+-- end Add Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 1
+
+-- Add Student --
+Name: Young Kid
+Email: young@example.com
+Phone (10 digits): 9876500101
+Date of birth (YYYY-MM-DD): 2015-06-10
+City: Madurai
+Student is under 18: emergency contact is required.
+Emergency contact name: 
+Emergency contact phone (10 digits): 
+[Input error] Students under 18 need an emergency contact name AND phone.
+-- end Add Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 1
+
+-- Add Student --
+Name: Young Kid
+Email: young@example.com
+Phone (10 digits): 9876500101
+Date of birth (YYYY-MM-DD): 2015-06-10
+City: Madurai
+Student is under 18: emergency contact is required.
+Emergency contact name: K. Parent
+Emergency contact phone (10 digits): 9876500102
+Student added with id 17: [S17] Young Kid, 11y minor, Madurai, ph 9876500101, young@example.com
+-- end Add Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 1
+
+-- Add Student --
+Name: Copy Cat
+Email: arjun.k@example.com
+Phone (10 digits): 9876500103
+Date of birth (YYYY-MM-DD): 2000-01-01
+City: Trichy
+[Database constraint] UNIQUE constraint failed: student.email  (is the email already registered?)
+-- end Add Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 1
+
+-- Add Student --
+Name: Bad Date
+Email: bad.date@example.com
+Phone (10 digits): 9876500104
+Date of birth (YYYY-MM-DD): 2010-02-30
+[Input error] Date of birth must be a real date in YYYY-MM-DD format (got '2010-02-30').
+-- end Add Student --
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: abc
+[Input error] 'abc' is not a valid option. Enter 0-7.
+
+========== PlayArena Back-Office ==========
+ 1. Add Student
+ 2. View Students
+ 3. Update Student Phone
+ 4. Delete Student
+ 5. Enroll Student in Batch
+ 6. Record Payment
+ 7. Reports
+ 0. Exit
+===========================================
+Choose an option: 0
+Goodbye!
+
+[exit code 0]
